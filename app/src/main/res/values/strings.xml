@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ley Electoral Cuba</string>
+    <string name="placeholder_articulo_211">Añade el texto oficial del Artículo 211 en assets/articulo_211.txt.</string>
+</resources>
+

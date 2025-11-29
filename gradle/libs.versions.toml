@@ -1,0 +1,28 @@
+[versions]
+agp = "8.2.2"
+kotlin = "1.9.22"
+compose-bom = "2024.08.00"
+material3 = "1.2.1"
+material = "1.11.0"
+activity-compose = "1.8.2"
+lifecycle = "2.7.0"
+pdf-viewer = "3.2.0-beta.1"
+accompanist = "0.34.0"
+
+[libraries]
+androidx-compose-bom = { module = "androidx.compose:compose-bom", version.ref = "compose-bom" }
+androidx-compose-ui = { module = "androidx.compose.ui:ui" }
+androidx-compose-ui-graphics = { module = "androidx.compose.ui:ui-graphics" }
+androidx-compose-ui-tooling = { module = "androidx.compose.ui:ui-tooling" }
+androidx-compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
+androidx-compose-material3 = { module = "androidx.compose.material3:material3", version.ref = "material3" }
+androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activity-compose" }
+androidx-lifecycle-runtime-ktx = { module = "androidx.lifecycle:lifecycle-runtime-ktx", version.ref = "lifecycle" }
+pdf-viewer = { module = "com.github.mhiew:android-pdf-viewer", version.ref = "pdf-viewer" }
+google-material = { module = "com.google.android.material:material", version.ref = "material" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+
+
